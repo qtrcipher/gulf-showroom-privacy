@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+# iCloud / Finder conflict duplicates
+* 2.*
+*\ 2
